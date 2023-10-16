@@ -1,0 +1,5 @@
+.pio
+.vscode
+certs
+secrets.h
+secrets.txt

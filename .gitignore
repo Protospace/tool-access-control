@@ -1,5 +1,5 @@
-board_firmware/.pio
-board_firmware/.vscode
-board_firmware/certs
-board_firmware/include/secrets.h
-board_firmware/secrets.txt
+.pio
+.vscode
+certs
+secrets.h
+secrets.txt
