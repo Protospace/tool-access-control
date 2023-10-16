@@ -322,7 +322,6 @@ void setup()
     }
 
     load_cache();
-    //TODO: add daily cache download
 
     if (digitalRead(OFF_BUT) == LOW)  // Button pressed at startup
     {
