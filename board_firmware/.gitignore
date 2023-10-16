@@ -1,5 +1,0 @@
-.pio
-.vscode
-certs
-include/secrets.h
-secrets.txt
