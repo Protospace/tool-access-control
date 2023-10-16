@@ -23,7 +23,7 @@ void check_button_state()
     else  
     {
         unsigned long run_time = millis();
-        if (run_time > 10000) //button pressed at bootup for 10s
+        if (run_time > BUTTON_RESET_DURATION) //button pressed at bootup for 10s
         {
             Serial.println(WIFI_DELETE);
             start_buttonstate = false;
